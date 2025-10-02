@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <if=input.head>
+      <${input.head}/>
+    </if>
+  </head>
+  <body>
+    <if=input.skipTo>
+      <app-skip skipTo=input.skipTo/>
+    </if>
+    <${input.body}/>
+  </body>
+</html>
